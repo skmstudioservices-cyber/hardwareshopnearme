@@ -65,5 +65,66 @@
       "url": "https://www.bis.gov.in/",
       "note": "Indian standards and product certification information where applicable."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "hardware-shopping-measurements-materials-and-fitting-guide",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "hardware shop",
+      "title": "Buying Hardware Supplies: Measurements, Material Grades and Safe Fit",
+      "description": "Plan a hardware-store visit with measurements, material compatibility, quantity checks and safe installation considerations.",
+      "intro": "A nearby hardware shop listing helps you locate a supplier, but it does not confirm stock, product grade or suitability for your project. Take accurate measurements, explain the intended use and compare the item specifications before buying.",
+      "sections": [
+        {
+          "heading": "Measure the job before visiting",
+          "body": "Write down dimensions, quantities and the material you are working with. For fittings, note thread type, diameter and connection details where known. Bring a sample or photograph when useful, but do not rely on a photo alone for a safety-critical or precision component.",
+          "points": [
+            "Record dimensions and quantities before shopping.",
+            "Note the material and intended indoor or outdoor use.",
+            "Bring a sample or clear reference for compatibility checks."
+          ]
+        },
+        {
+          "heading": "Compare material grades and product specifications",
+          "body": "Items that look similar can differ in load rating, corrosion resistance, finish and intended application. Ask the shop for manufacturer details, product labels and warranty information. For structural, electrical, plumbing or fire-safety work, follow applicable standards and use qualified tradespeople rather than guessing from appearance.",
+          "points": [
+            "Check the brand, model, dimensions and material specification.",
+            "Ask about load rating, corrosion resistance or intended use where relevant.",
+            "Use qualified help for electrical, structural and safety-critical work."
+          ]
+        },
+        {
+          "heading": "Confirm quantity, returns and installation needs",
+          "body": "Check whether the price is per piece, pack, length or weight and whether accessories are included. Keep the receipt and ask about exchange rules before opening or cutting materials. Make sure the product can be transported and installed safely with the tools and fittings available.",
+          "points": [
+            "Confirm units, pack size and total quantity before payment.",
+            "Ask about returns for cut, opened or special-order items.",
+            "Keep the receipt and installation instructions."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can a hardware-shop listing confirm that an item is in stock?",
+          "a": "No. Inventory changes by shop and day. Call the store with the exact size or model before travelling."
+        },
+        {
+          "q": "What should I take when buying a replacement fitting?",
+          "a": "Take accurate measurements and, where safe, a sample or clear photograph. Confirm material, size and connection type with the supplier."
+        },
+        {
+          "q": "Can I install electrical or structural hardware myself?",
+          "a": "Use qualified professionals for work that affects electrical, structural, plumbing or fire safety, and follow applicable standards."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bureau of Indian Standards",
+          "url": "https://www.bis.gov.in/",
+          "note": "Indian standards and product certification information where applicable."
+        }
+      ]
+    }
   ]
 }
